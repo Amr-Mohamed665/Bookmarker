@@ -1,0 +1,116 @@
+body {
+  background-color: #f7ecde;
+}
+.line {
+  border: dotted 2px;
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  font-size: 50px;
+  font-weight: 500;
+  position: relative;
+  width: 265px;
+}
+
+h1::before {
+  content: "";
+  width: 265px;
+  height: 35%;
+  background-color: #f3c260;
+  position: absolute;
+  bottom: 0;
+  z-index: -1;
+  transition: 400ms;
+}
+
+h1:hover::before {
+  height: 70%;
+}
+
+h2 {
+  font-family: "Righteous", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+
+  background-image: linear-gradient(90deg, #01f351, hsl(55, 86%, 44%));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body {
+  font-family: "PT Sans Caption", sans-serif;
+  font-size: 16px;
+}
+label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.addsite {
+  width: 150px;
+  height: 40px;
+  background-color: #bb4120;
+  color: white;
+  border-color: transparent;
+}
+
+.addsite:active {
+  background-color: transparent;
+  color: black;
+  border-color: black;
+  border-width: 1px;
+}
+
+.visit {
+  background-color: #9eb23b;
+  color: white;
+  border-color: transparent;
+  height: 40px;
+  max-width: 85px;
+  padding: 0;
+}
+.visit a {
+  text-decoration: none;
+  color: white;
+  padding: 11px;
+}
+.visit:active {
+  background-color: transparent;
+  color: black;
+  border-color: black;
+  border-width: 1px;
+}
+.visit:active a {
+  color: black;
+}
+
+.remove {
+  background-color: #eb1d36;
+  color: white;
+  border-color: transparent;
+  height: 40px;
+  width: 100px;
+}
+.remove:active {
+  background-color: transparent;
+  color: black;
+  border-color: black;
+  border-width: 1px;
+}
+
+.form-control:focus {
+  border-color: none;
+  box-shadow: var(--bs-border-color);
+}
+
+.header {
+  height: 40px;
+}
+
+.visit {
+  width: 90px;
+}
+.remove {
+  width: 100px;
+}
